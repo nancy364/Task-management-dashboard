@@ -1,0 +1,87 @@
+# 🚀 TaskFlow
+
+A modern and responsive **Project & Task Management Dashboard** built with React.js, Tailwind CSS, Zustand and Recharts.
+
+TaskFlow helps users manage projects, track tasks, monitor progress and visualize task analytics through a clean and responsive dashboard.
+
+---
+
+## ✨ Features
+
+- 📊 Interactive Dashboard
+- ✅ Task Management
+  - Create tasks
+  - Delete tasks
+  - Update task status
+  - Task priority management
+- 📁 Project Management
+  - Create projects
+  - Delete projects
+  - Track project progress
+- 👥 Team Management
+- ⚙️ Settings Page
+- 🔍 Task Search
+- 🔔 Notification Dropdown
+- 📈 Task Analytics using charts
+- 📱 Responsive design for desktop and mobile
+- 🍔 Mobile hamburger navigation
+- 🎨 Modern and clean UI
+- ⚡ Global state management using Zustand
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- React.js
+- React Router DOM
+- Tailwind CSS
+- Lucide React
+
+### State Management
+
+- Zustand
+
+### Data Visualization
+
+- Recharts
+
+### Development Tools
+
+- Vite
+- npm
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```text
+TaskFlow/
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   └── Sidebar.jsx
+│   │
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Tasks.jsx
+│   │   ├── Team.jsx
+│   │   └── Settings.jsx
+│   │
+│   ├── store/
+│   │   ├── taskStore.js
+│   │   └── projectStore.js
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── public/
+├── package.json
+├── tailwind.config.js
+├── postcss.config.js
+└── README.md
